@@ -9,12 +9,12 @@ Las fotos de `img/` son de **Pexels** (licencia gratuita, uso comercial permitid
 | hero.jpg | **Foto propia de Dakota WJP** — oficial en caseta residencial con aguja |
 | equipo.jpg | pexels.com/photo/19317897 — equipo en sala de control |
 | personal.jpg | pexels.com/photo/8285775 — guardias en puerta de vidrio, de noche |
-| servicio-guardias.jpg | pexels.com/photo/7714723 — oficial con radio |
-| servicio-cctv.jpg | pexels.com/photo/11783119 — operador frente a pared de monitores |
+| servicio-guardias.jpg | **Foto propia de Dakota WJP** — oficiales en la entrada de la Basílica de los Ángeles |
+| servicio-cctv.jpg | **Foto propia de Dakota WJP** — capacitación con equipo de grabación Hikvision |
 | servicio-alarmas.jpg | **Foto propia de Dakota WJP** — equipo coordinando con radio y equipo de alarma |
 | servicio-acceso.jpg | pexels.com/photo/13657375 — tarjeta en lector de acceso |
-| servicio-residencial.jpg | pexels.com/photo/30516933 — oficiales en motocicleta, residencial |
-| servicio-empresarial.jpg | pexels.com/photo/256219 — operadores en centro de monitoreo |
+| servicio-residencial.jpg | **Foto propia de Dakota WJP** — dos oficiales con uniforme |
+| servicio-empresarial.jpg | **Foto propia de Dakota WJP** — oficiales resguardando un evento |
 
 Lo ideal, a futuro, es reemplazarlas por fotos propias de Dakota WJP con el uniforme real.
 Para eso sirven las indicaciones de abajo (fotos propias o generadas con IA, mismo nombre de archivo).
